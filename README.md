@@ -74,12 +74,23 @@ Ready-to-run builds for Windows, macOS and Linux, on both Intel/AMD and ARM, are
 push to `main`. Each download is one self-contained executable: no .NET install is needed.
 
 ```bash
-tar -xzf AVAGravitar-linux-arm64.tar.gz     # or linux-x64, linux-arm, osx-arm64, osx-x64
+tar -xzf AVAGravitar-linux-arm64.tar.gz     # or linux-x64, linux-arm
 ./AVAGravitar
 ```
 
-On Windows, unzip `AVAGravitar-win-x64.zip` (or `-win-arm64`, `-win-x86`) and run `AVAGravitar.exe`. On
-macOS, if Gatekeeper refuses to open it, run `xattr -d com.apple.quarantine AVAGravitar` once.
+- **Windows**: unzip `AVAGravitar-win-x64.zip` (or `-win-arm64`, `-win-x86`) and run `AVAGravitar.exe`.
+- **macOS**: untar `AVAGravitar-osx-arm64.tar.gz` (Apple silicon) or `-osx-x64` (Intel) and open `AVAGravitar.app`. It isn't
+  signed with an Apple developer ID, so the first time macOS won't open it: choose **Done**, then open
+  **System Settings › Privacy & Security**, scroll down to the note about AVAGravitar and click **Open Anyway**. If macOS
+  says instead that the app "is damaged and can't be opened", clear the download mark once in Terminal, in the
+  folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVAGravitar.app
+  ```
+- **Linux**: untar and run `./AVAGravitar`. To put it in the app launcher with its icon, run
+  `./AVAGravitar install-desktop` once (`uninstall-desktop` takes it out; after moving the game, install again).
+
+`AVAGravitar --version` prints the version and exits.
 
 ### Linux: sound and gamepads
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAGravitar's icon: a small capsule ship burning its thruster against a planet's pull, on a dotted curved
+       path over glowing vector rock with a gun bunker on a ledge, a ringed planet in the sky, in our own colours
+       and shapes. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it.
+       AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05061a"/>
+      <stop offset="1" stop-color="#10183a"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#sky)"/>
+    <g fill="#ffffff">
+      <circle cx="36" cy="52" r="2.5"/><circle cx="110" cy="34" r="2"/><circle cx="52" cy="120" r="2"/>
+      <circle cx="226" cy="132" r="2"/><circle cx="140" cy="76" r="2"/>
+    </g>
+    <!-- the ringed planet -->
+    <circle cx="190" cy="62" r="26" fill="#c04aff"/>
+    <circle cx="182" cy="54" r="9" fill="#e09aff"/>
+    <ellipse cx="190" cy="64" rx="44" ry="10" fill="none" stroke="#ffd84a" stroke-width="5" transform="rotate(-18 190 64)"/>
+    <!-- the vector rock -->
+    <path d="M0 256 V176 L30 190 L56 160 L84 196 L112 184 L140 214 L170 172 L206 172 L224 196 L256 184 V256 Z" fill="#0a2a24" stroke="#3aff9a" stroke-width="5" stroke-linejoin="round"/>
+    <!-- a gun bunker on the ledge -->
+    <path d="M176 172 V160 Q188 148 200 160 V172 Z" fill="#ff3a4a"/>
+    <rect x="196" y="152" width="18" height="5" rx="2" fill="#ff3a4a" transform="rotate(-30 196 155)"/>
+    <!-- the path, bending under gravity -->
+    <path d="M30 70 Q70 70 100 104" fill="none" stroke="#7ad8ff" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <!-- the ship, tilted, thruster burning -->
+    <g transform="rotate(30 124 128)">
+      <path d="M114 148 L124 178 L134 148 Z" fill="#ff9a2a"/>
+      <path d="M118 148 L124 166 L130 148 Z" fill="#ffe86a"/>
+      <path d="M108 150 L100 160 M140 150 L148 160" stroke="#d8e4ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M104 150 V128 C104 110 112 100 124 100 C136 100 144 110 144 128 V150 Z" fill="#d8e4ff" stroke="#05061a" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="124" cy="124" r="9" fill="#2a8aff" stroke="#05061a" stroke-width="3"/>
+    </g>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#3aaa8a" stroke-opacity="0.7" stroke-width="5"/>
+</svg>
